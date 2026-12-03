@@ -5,6 +5,15 @@
 Defenses against **prompt injection** for agents that read content they didn't write: tool results, web pages,
 retrieved documents, emails.
 
+## Install
+
+```bash
+npm i github:forjoa/prompt-guard
+```
+
+Ships TypeScript sources (`exports` points at `src/index.ts`), which Vite, Next.js, Expo/Metro, tsx and Bun compile
+directly. Try it in the [playground](https://llm-toolkit-playground.vercel.app).
+
 ```ts
 import { guardToolResult, SPOTLIGHT_SYSTEM_NOTE } from "prompt-guard";
 
